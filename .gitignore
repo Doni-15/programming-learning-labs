@@ -1,0 +1,15 @@
+build/
+bin/
+lib/
+backup/
+*.exe
+*.o
+*.obj
+*.ppu
+*.compiled
+*.lps
+*.rar
+*.log
+.DS_Store
+.idea/
+.vscode/
